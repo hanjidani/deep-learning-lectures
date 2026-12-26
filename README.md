@@ -20,7 +20,7 @@ Ten short notebooks for teaching deep learning, starting from basic Python and e
 Open a notebook in Colab, or install the packages locally:
 
 ```bash
-pip install jupyter numpy pandas matplotlib torch torchvision
+pip install jupyter numpy pandas matplotlib torch torchvision scikit-learn seaborn
 ```
 
 MNIST, CIFAR-10 and the Moore's law data are downloaded when the notebooks run. Most notebooks include saved outputs, so you can read them without running anything.
